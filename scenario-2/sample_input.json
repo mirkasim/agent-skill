@@ -1,0 +1,92 @@
+[
+  {
+    "id": "db-conn-refused",
+    "log": "2025-11-08T03:14:09Z ERROR [orders] DB-1042 connection to mysql primary refused after 3 retries\n2025-11-08T03:14:10Z ERROR [orders] failing health check, returning 503",
+    "expected": {
+      "severity": "ERROR",
+      "error_code": "DB-1042",
+      "team": "database"
+    }
+  },
+  {
+    "id": "oom-killed",
+    "log": "2025-11-08T11:02:44Z CRITICAL [kubelet] container payments-worker OOMKilled exit_code=137 INFRA-OOM-137\n2025-11-08T11:02:45Z INFO  [kubelet] restarting pod payments-worker-7c9 (attempt 4)",
+    "expected": {
+      "severity": "CRITICAL",
+      "error_code": "INFRA-OOM-137",
+      "team": "infra"
+    }
+  },
+  {
+    "id": "auth-401-burst",
+    "log": "2025-11-08T08:21:00Z WARN  [gateway] AUTH-401 token expired for user_id=88231 path=/api/v1/me\n2025-11-08T08:21:01Z WARN  [gateway] AUTH-401 token expired for user_id=88231 path=/api/v1/me\n2025-11-08T08:21:02Z WARN  [gateway] AUTH-401 token expired for user_id=88231 path=/api/v1/me",
+    "expected": {
+      "severity": "WARN",
+      "error_code": "AUTH-401",
+      "team": "auth"
+    }
+  },
+  {
+    "id": "pay-gateway-timeout",
+    "log": "2025-11-08T15:09:33Z ERROR [checkout] PAY-504 stripe charge timeout after 30s order_id=ord_91a2\n2025-11-08T15:09:33Z ERROR [checkout] returning HTTP/1.1\" 502 to client",
+    "expected": {
+      "severity": "ERROR",
+      "error_code": "PAY-504",
+      "team": "payments"
+    }
+  },
+  {
+    "id": "disk-full",
+    "log": "2025-11-08T22:47:10Z CRITICAL [node-exporter] INFRA-DISK-FULL /var/log at 100% on node ip-10-0-3-12\n2025-11-08T22:47:11Z ERROR [fluentbit] cannot rotate logs: no space left on device",
+    "expected": {
+      "severity": "CRITICAL",
+      "error_code": "INFRA-DISK-FULL",
+      "team": "infra"
+    }
+  },
+  {
+    "id": "slow-query",
+    "log": "2025-11-08T13:55:01Z WARN  [analytics] slow query detected duration=4823ms query=\"SELECT * FROM events WHERE ts > ?\"\n2025-11-08T13:55:01Z INFO  [analytics] postgres query plan recorded",
+    "expected": {
+      "severity": "WARN",
+      "error_code": "NONE",
+      "team": "database"
+    }
+  },
+  {
+    "id": "upstream-timeout",
+    "log": "2025-11-08T17:30:22Z ERROR [edge-proxy] NET-TIMEOUT upstream=recommendations.svc:8080 deadline=2s\n2025-11-08T17:30:22Z ERROR [edge-proxy] returning HTTP/1.1\" 504 to client",
+    "expected": {
+      "severity": "ERROR",
+      "error_code": "NET-TIMEOUT",
+      "team": "network"
+    }
+  },
+  {
+    "id": "cert-expiry",
+    "log": "2025-11-08T06:00:00Z WARN  [tls] certificate for api.example.com expires in 7 days (issuer=LetsEncrypt)\n2025-11-08T06:00:00Z INFO  [tls] reload schedule unchanged",
+    "expected": {
+      "severity": "WARN",
+      "error_code": "NONE",
+      "team": "infra"
+    }
+  },
+  {
+    "id": "service-startup",
+    "log": "2025-11-08T09:00:00Z INFO  [orders] starting orders v1.42.0 commit=ab12cd\n2025-11-08T09:00:01Z INFO  [orders] listening on 0.0.0.0:8080\n2025-11-08T09:00:01Z INFO  [orders] ready",
+    "expected": {
+      "severity": "INFO",
+      "error_code": "NONE",
+      "team": "infra"
+    }
+  },
+  {
+    "id": "panic-stack-trace",
+    "log": "2025-11-08T19:14:09Z FATAL [billing] panic: runtime error: invalid memory address or nil pointer dereference\n2025-11-08T19:14:09Z FATAL [billing] goroutine 42 [running]:\n2025-11-08T19:14:09Z FATAL [billing] main.processCharge(0x0)\n2025-11-08T19:14:09Z FATAL [billing] /app/billing/charge.go:118 +0x2af",
+    "expected": {
+      "severity": "CRITICAL",
+      "error_code": "NONE",
+      "team": "payments"
+    }
+  }
+]

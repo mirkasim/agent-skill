@@ -1,0 +1,114 @@
+[
+  {
+    "id": "senior-backend",
+    "resume": "JANE DOE\nSenior Software Engineer\njane.doe@example.com | +1 (415) 555-0142 | San Francisco, CA\n\nEXPERIENCE\nSenior Software Engineer, Acme Corp (2019 - Present)\n  - Led migration of monolith to Kubernetes; reduced p99 latency 40%.\n  - Stack: Go, Python, PostgreSQL, Redis, AWS, Docker.\n\nSoftware Engineer, Beta Labs (2015 - 2019)\n  - Built FastAPI billing services on AWS.\n\nEDUCATION\nB.S. Computer Science, Stanford University, 2015",
+    "expected": {
+      "name": "Jane Doe",
+      "email": "jane.doe@example.com",
+      "phone": "+14155550142",
+      "current_role": "Senior Software Engineer",
+      "years_experience": 11,
+      "skills": ["aws", "docker", "fastapi", "go", "kubernetes", "postgres", "python", "redis"],
+      "education_level": "bachelor",
+      "seniority": "senior"
+    }
+  },
+  {
+    "id": "junior-frontend",
+    "resume": "ALEX PARK\nFrontend Developer\n\nalex.park@example.com / +1-650-555-0177 / Mountain View, CA\n\nEXPERIENCE\nFrontend Developer, Pixel Inc. (Aug 2024 - Present)\n  - Building SPAs in React + TypeScript.\n  - Deployments via Docker on GCP.\n\nEDUCATION\nB.A. Information Science, UC Davis, 2024",
+    "expected": {
+      "name": "Alex Park",
+      "email": "alex.park@example.com",
+      "phone": "+16505550177",
+      "current_role": "Frontend Developer",
+      "years_experience": 2,
+      "skills": ["docker", "gcp", "react", "typescript"],
+      "education_level": "bachelor",
+      "seniority": "junior"
+    }
+  },
+  {
+    "id": "phd-ml-researcher",
+    "resume": "DR. MARIA CHEN\nSenior ML Research Scientist\nm.chen@example.org +1 (212) 555-0193 New York, NY\n\nEXPERIENCE\nSenior ML Research Scientist, OpenLab (2019 - Present)\n  Led NLP team developing transformer models in Python.\n\nResearch Scientist, DeepCo (2017 - 2019)\n  Computer vision pipelines.\n\nEDUCATION\nPh.D. Computer Science, MIT, 2017\nM.S. Computer Science, MIT, 2014\nB.S. Mathematics, MIT, 2012",
+    "expected": {
+      "name": "Maria Chen",
+      "email": "m.chen@example.org",
+      "phone": "+12125550193",
+      "current_role": "Senior ML Research Scientist",
+      "years_experience": 9,
+      "skills": ["computer_vision", "machine_learning", "nlp", "python"],
+      "education_level": "phd",
+      "seniority": "senior"
+    }
+  },
+  {
+    "id": "staff-engineer",
+    "resume": "TOM BAUER\nStaff Software Engineer\n\ntom.bauer@example.io | +49 30 5550 1234 | Berlin, Germany\n\nEXPERIENCE\nStaff Software Engineer, Globex (2020 - Present)\n  - Java/Spring services on Kubernetes, PostgreSQL.\n\nSenior Engineer, Initech (2014 - 2020)\n  - Java, Spring, MySQL.\n\nSoftware Engineer, Initrode (2011 - 2014)\n\nEDUCATION\nM.Sc. Computer Science, TU Berlin, 2011",
+    "expected": {
+      "name": "Tom Bauer",
+      "email": "tom.bauer@example.io",
+      "phone": "+493055501234",
+      "current_role": "Staff Software Engineer",
+      "years_experience": 15,
+      "skills": ["java", "kubernetes", "mysql", "postgres", "spring"],
+      "education_level": "master",
+      "seniority": "staff"
+    }
+  },
+  {
+    "id": "intern",
+    "resume": "PRIYA SINGH\nSoftware Engineering Intern\n\npriya.s@example.com / +1-408-555-0188 / Sunnyvale, CA\n\nEXPERIENCE\nSoftware Engineering Intern, Hooli (May 2026 - Present)\n  - Internal tools in Python and SQL.\n\nEDUCATION\nB.S. Computer Science, UC Berkeley (in progress, expected 2027)\nLincoln High School Diploma, 2022",
+    "expected": {
+      "name": "Priya Singh",
+      "email": "priya.s@example.com",
+      "phone": "+14085550188",
+      "current_role": "Software Engineering Intern",
+      "years_experience": 0,
+      "skills": ["python", "sql"],
+      "education_level": "high_school",
+      "seniority": "intern"
+    }
+  },
+  {
+    "id": "mid-fullstack",
+    "resume": "CARLOS RIVERA\nFull-Stack Engineer\ncarlos.rivera@example.net (305) 555-0101 Miami, FL\n\nEXPERIENCE\nFull-Stack Engineer, Wave Studio (2021 - Present)\n  React and Node.js apps backed by MongoDB. Deployed on AWS.\n\nWeb Developer, Sun Agency (2020 - 2021)\n  JavaScript and jQuery sites.\n\nEDUCATION\nB.A. Marketing, University of Miami, 2020",
+    "expected": {
+      "name": "Carlos Rivera",
+      "email": "carlos.rivera@example.net",
+      "phone": "+13055550101",
+      "current_role": "Full-Stack Engineer",
+      "years_experience": 6,
+      "skills": ["aws", "javascript", "mongodb", "node", "react"],
+      "education_level": "bachelor",
+      "seniority": "mid"
+    }
+  },
+  {
+    "id": "principal",
+    "resume": "YUKI TANAKA\nPrincipal Engineer\n\nyuki.tanaka@example.jp | +81-3-5550-9876 | Tokyo, Japan\n\nEXPERIENCE\nPrincipal Engineer, NovaTech (2017 - Present)\n  Distributed systems in Rust and C++. Cloud infra on AWS using Kubernetes.\n\nSenior Engineer, NovaTech (2012 - 2017)\n  C++ services.\n\nEngineer, Aoki Systems (2008 - 2012)\n\nEDUCATION\nM.Eng. Computer Engineering, University of Tokyo, 2008",
+    "expected": {
+      "name": "Yuki Tanaka",
+      "email": "yuki.tanaka@example.jp",
+      "phone": "+81355509876",
+      "current_role": "Principal Engineer",
+      "years_experience": 18,
+      "skills": ["aws", "c++", "kubernetes", "rust"],
+      "education_level": "master",
+      "seniority": "principal"
+    }
+  },
+  {
+    "id": "bootcamp-no-degree",
+    "resume": "MIKE JOHNSON\nBackend Engineer\n\nmike.johnson@example.com | +1-503-555-0143 | Portland, OR\n\nEXPERIENCE\nBackend Engineer, Riverdale Apps (2023 - Present)\n  - Django services backed by PostgreSQL.\n\nJunior Backend Engineer, FreshStart (2022 - 2023)\n  - Python scripting.\n\nEDUCATION\nHack Reactor Coding Bootcamp, 2022\nRoosevelt High School Diploma, 2014",
+    "expected": {
+      "name": "Mike Johnson",
+      "email": "mike.johnson@example.com",
+      "phone": "+15035550143",
+      "current_role": "Backend Engineer",
+      "years_experience": 4,
+      "skills": ["django", "postgres", "python"],
+      "education_level": "high_school",
+      "seniority": "mid"
+    }
+  }
+]

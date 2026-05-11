@@ -1,0 +1,14 @@
+[project]
+name = "agent-skill"
+version = "0.1.0"
+description = "Streamlit demo comparing an LLM agent's performance with and without a SKILL.md prompt scaffold."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "streamlit>=1.50",
+    "requests>=2.32",
+    "pandas>=2.2",
+]
+
+[tool.uv]
+package = false

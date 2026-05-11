@@ -1,0 +1,59 @@
+[
+  {
+    "title": "Q3 Performance Review",
+    "summary": "Strong growth in user base with steady revenue increase across all major regions.",
+    "metrics": {
+      "revenue": "$1.2M",
+      "active_users": "15k",
+      "churn_rate": "2.4%",
+      "nps": "62"
+    },
+    "recommendations": [
+      "Scale paid marketing in EMEA",
+      "Optimize server load for peak hours",
+      "Launch referral program in Q4"
+    ]
+  },
+  {
+    "title": "Weekly System Update",
+    "metrics": {
+      "cpu_avg": "45%",
+      "memory_avg": "61%",
+      "p95_latency": "180ms"
+    },
+    "recommendations": [
+      "Monitor logs for 5xx spike on Friday",
+      "Plan a memory profiling pass next sprint"
+    ]
+  },
+  {
+    "title": "Daily Operations Brief",
+    "summary": "All systems nominal. No incidents in the last 24 hours.",
+    "metrics": {
+      "uptime": "100%",
+      "latency": "120ms"
+    },
+    "recommendations": []
+  },
+  {
+    "title": "Customer Support Snapshot",
+    "summary": "Ticket volume down 12% week over week; CSAT trending up.",
+    "metrics": {
+      "tickets_open": "47",
+      "avg_first_response": "8m",
+      "csat": "4.6/5"
+    },
+    "recommendations": [
+      "Update onboarding FAQ to deflect billing questions",
+      "Cross-train tier 1 agents on the new mobile app"
+    ]
+  },
+  {
+    "title": "Security Posture",
+    "metrics": {
+      "vulns_critical": "0",
+      "vulns_high": "3",
+      "patched_this_week": "11"
+    }
+  }
+]
