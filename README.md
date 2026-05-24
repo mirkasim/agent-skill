@@ -103,6 +103,19 @@ signature is always visible; the rulebook is loaded on demand.
    ollama pull smollm2:1.7b
    ```
 
+## Setup
+
+Create the virtual environment and install dependencies with uv:
+
+```bash
+uv venv                 # create .venv (uses the pinned Python 3.11+)
+uv sync                 # install dependencies from uv.lock into .venv
+```
+
+`uv sync` reads `pyproject.toml`/`uv.lock` and installs the exact pinned
+versions. To activate the environment manually, run `source .venv/bin/activate`
+— though `uv run` (used by `./run.sh`) handles this for you.
+
 ## Run
 
 ```bash
